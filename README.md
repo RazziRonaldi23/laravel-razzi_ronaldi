@@ -1,6 +1,6 @@
 # Laravel Product API - Razzi Ronaldi
 
-![Build](https://github.com/razzironaldi/laravel-razzi_ronaldi/actions/workflows/ci.yml/badge.svg?branch=main)
+![Build](https://github.com/RazziRonaldi23/laravel-razzi_ronaldi/actions/workflows/ci.yml/badge.svg?branch=main)
 ![Coverage](https://img.shields.io/badge/coverage-85%25%2B-brightgreen)
 ![Laravel](https://img.shields.io/badge/Laravel-13-red)
 
@@ -42,7 +42,7 @@ Modul utama: Product
 
 ## Catatan GitHub Actions
 
-GitHub Actions sudah dibuat melalui file .github/workflows/ci.yml. Workflow tidak dapat berjalan karena akun GitHub mengalami billing issue pada payment method. Pengujian tetap berhasil dijalankan secara lokal.
+GitHub Actions berjalan melalui file .github/workflows/ci.yml. Workflow menjalankan PHPUnit, Laravel Pint, PHPStan, dan coverage saat push atau pull request.
 
 ## Dokumentasi
 
@@ -50,3 +50,6 @@ GitHub Actions sudah dibuat melalui file .github/workflows/ci.yml. Workflow tida
 - ERD: docs/ERD.md
 - Postman Collection: docs/postman/product-api.postman_collection.json
 - Contributing Guide: CONTRIBUTING.md
+
+## GitHub Actions Verification
+Repository ini sudah dipindahkan ke akun GitHub baru untuk menjalankan GitHub Actions tanpa kendala billing.
